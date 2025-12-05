@@ -1,0 +1,288 @@
+*{
+	box-sizing: border-box;
+}
+
+body{
+	margin: 0px;
+	font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(250, 250, 250);
+}
+
+.clear{
+	clear: both;
+}
+
+.col-1{width: 8.33%;}
+.col-2{width: 16.66%;}
+.col-3{width: 25.0%;}
+.col-4{width: 33.33%;}
+.col-5{width: 41.66%;}
+.col-6{width: 50.0%;}
+.col-7{width: 58.33%;}
+.col-8{width: 66.66%;}
+.col-9{width: 75.0%;}
+.col-10{width: 83.33%;}
+.col-11{width: 91.66%;}
+.col-12{width: 100%;}
+
+[class*="col-"]{
+	width: 100%;
+	float: left;
+}
+
+/*--------------------------------HEADER-------------------------------------------*/
+#header{
+    height: 76px;
+    width: 100%;
+    position: fixed;
+}
+
+#top-header{
+    height: 76px;
+    background-color: rgb(27, 217, 125);
+    width: 100%;
+}
+
+#logo-header{
+    float: left;
+    width: 25%;
+    height: 100%;
+    text-align: right;
+    padding-right: 60px;
+    font-size: 25pt;
+    color: white;
+    padding-top: 18px;
+}
+
+#logo-header a{
+    text-decoration: none;
+    color: white;
+}
+
+/*--------------------------------CONTENT-------------------------------------------*/
+#content{
+    width: 100%;
+    height: 835px;
+    padding-top: 76px;
+}
+
+/*------------------content-1---------------*/
+#in-content-1{
+    float: left;
+    height: 100%;
+    width: 70%;
+    background-color: black;
+}
+
+#content-1-top span{
+    font-size: 14pt;
+    color: rgb(27, 217, 125);
+    font-weight: bolder;
+}
+
+#back-content{
+    width: 20%;
+    float: left;
+    padding: 30px;
+}
+
+#back-content a{
+    text-decoration: none;
+    font-size: 14pt;
+    color: white;
+}
+
+#title-content{
+    width: 80%;
+    float: left;
+    padding: 30px 300px;
+}
+
+#content-1-bottom{
+    width: 100%;
+    padding: 20px 150px;
+}
+
+#content-1-bottom h3{
+    color: white;
+    padding: 0px 10px;
+}
+
+#ticket-type{
+    width: 50%;
+    float: left;
+}
+
+#choose-type{
+    color: rgb(27, 217, 125);
+    font-weight: bolder;
+    font-size: 14pt;
+    padding: 0px 10px;
+}
+
+#price{
+    color: rgb(181, 181, 181);
+    padding: 10px;
+}
+
+#ticket-quantity{
+    width: 50%;
+    float: left;
+    text-align: right;
+    padding: 0px 10px;
+    margin-bottom: 30px;
+}
+
+#ticket-quantity button{
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid rgb(27, 217, 125);
+    color: rgb(27, 217, 125);
+    cursor: pointer;
+}
+
+#number{
+    background-color: white;
+    font-size: 10pt;
+    padding: 8px 30px;
+    border-radius: 5px;
+}
+
+#content-1-bottom hr{
+    width: 100%;
+    height: 1px;
+    border: none;
+    border-top: 1px dashed rgb(181, 181, 181);
+}
+
+/*------------------content-2---------------*/
+#in-content-2{
+    float: left;
+    height: 100%;
+    width: 30%;
+    background-color: #252528;
+}
+
+#in-content-2 h4{
+    color: white;
+    padding: 0px 30px;
+}
+
+#info-booking{
+    background-color: #4c4c54;
+    width: 100%;
+    height: 70%;
+    padding: 10px 30px;
+}
+
+#info-booking span{
+    color: white;
+    font-size: 12pt;
+    line-height: 40px;
+}
+
+#info-booking hr{
+    width: 100%;
+    height: 1px;
+    border: none;
+    background-color: #252528;
+}
+
+#info-booking h3{
+    color: white;
+}
+
+#info-type{
+    width: 50%;
+    float: left;
+    color: white;
+}
+
+#info-price{
+    width: 50%;
+    float: left;
+    text-align: right;
+    color: rgb(27, 217, 125);
+}
+
+#buy-quantity{
+   color: white;
+   padding: 0px 30px;
+}
+
+#buy-quantity span{
+   font-size: 14pt;
+}
+
+#in-content-2 a{
+   font-size: 14pt;
+   background-color: rgb(27, 217, 125);
+   padding: 10px 120px;
+   margin: 0px 20px;
+   border-radius: 10px;
+   text-decoration: none;
+   color: white;
+   font-weight: bolder;
+}
+
+#in-content-2 a:hover{
+   background-color: rgb(0, 119, 62);
+}
+
+/* Cho mobile */
+@media only screen and (max-width: 768px){
+	
+}
+
+/*---------------------------------------------------------------------------*/
+/* Cho tablet */
+@media only screen and (min-width: 768px){
+    .col-s-1{width: 8.33%;}
+	.col-s-2{width: 16.66%;}
+	.col-s-3{width: 25.0%;}
+	.col-s-4{width: 33.33%;}
+	.col-s-5{width: 41.66%;}
+	.col-s-6{width: 50.0%;}
+	.col-s-7{width: 58.33%;}
+	.col-s-8{width: 66.66%;}
+	.col-s-9{width: 75.0%;}
+	.col-s-10{width: 83.33%;}
+	.col-s-11{width: 91.66%;}
+	.col-s-12{width: 100%;}
+    
+}
+
+/* Cho pc, laptop */
+@media only screen and (min-width: 1020px){
+	.col-m-1{width: 8.33%;}
+	.col-m-2{width: 16.66%;}
+	.col-m-3{width: 25.0%;}
+	.col-m-4{width: 33.33%;}
+	.col-m-5{width: 41.66%;}
+	.col-m-6{width: 50.0%;}
+	.col-m-7{width: 58.33%;}
+	.col-m-8{width: 66.66%;}
+	.col-m-9{width: 75.0%;}
+	.col-m-10{width: 83.33%;}
+	.col-m-11{width: 91.66%;}
+	.col-m-12{width: 100%;}
+
+}
+
+/* Cho TV */
+@media only screen and (min-width: 1280px){
+	.col-x-1{width: 8.33%;}
+	.col-x-2{width: 16.66%;}
+	.col-x-3{width: 25.0%;}
+	.col-x-4{width: 33.33%;}
+	.col-x-5{width: 41.66%;}
+	.col-x-6{width: 50.0%;}
+	.col-x-7{width: 58.33%;}
+	.col-x-8{width: 66.66%;}
+	.col-x-9{width: 75.0%;}
+	.col-x-10{width: 83.33%;}
+	.col-x-11{width: 91.66%;}
+	.col-x-12{width: 100%;}
+
+}

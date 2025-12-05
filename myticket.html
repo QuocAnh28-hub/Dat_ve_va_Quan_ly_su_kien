@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style/myticket.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>TichketQA Đặt vé sự kiện</title>
+    <script src="JavaScript/jquery-3.7.1.min.js"></script>
+    <script src="JavaScript/myticket.js"></script>
+</head>
+<body>
+    <div id="header">
+        <div id="top-header">
+            <div id="logo-header">
+                <i class="fa-solid fa-calendar-check"></i> <a href="index.html">TichketQA</a>
+            </div>
+            <div id="find-header">
+                <div id="in-find-header">
+                    <div id="logo-find-header"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <input type="search" placeholder="Bạn tìm gì hôm nay?"/>
+                    <button><b>Tìm kiếm</b></button>
+                </div>
+            </div>
+            <div id="function-header">
+                <div id="event-header">
+                    <a href="event-management.html">Sự kiện của tôi</a>
+                </div>
+                <div id="ticket-header">
+                    <a href="myticket.html"><i class="fa-solid fa-ticket"></i> Vé của tôi</a>
+                </div>
+                <div id="login-header">
+                    <a href="login.html">Đăng nhập </a> | <a href="signup.html"> Đăng ký</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="content">
+        <div id="in-content">
+            <div id="location"><a href="index.html"> Trang chủ > </a>Vé của tôi</div>
+            <div id="info-myticket">
+                <div id="user-list">
+                    <div id="info-user">
+                        <img src="img/avt.jpg" alt="Avt">
+                        <span>Tài khoản của</span><br/>
+                        <h4>Đỗ Hữu Quốc Ánh</h4>
+                    </div>
+                    <div id="menu-user">
+                        <ul>
+                            <li id="my-info"><a href="myinfo.html"><i class="fa-solid fa-user"></i> Thông tin tài khoản</a></li>
+                            <li id="my-ticket"><i class="fa-solid fa-ticket"></i> Vé của tôi</li>
+                        </ul>
+                    </div>
+                </div>
+                <div id="ticket-list">
+                    <div id="ticket-list-1">
+                        <h2>Vé của tôi</h2>
+                        <hr/>
+                    </div>
+                    <div id="ticket-list-2">
+                        <ul>
+                            <li>Tất cả</li>
+                            <li>Thành công</li>
+                            <li>Đang xử lý</li>
+                            <li>Đã hủy</li>
+                        </ul>
+                    </div>
+                    <div id="ticket-list-3">
+                        <div>
+                            <h3>Sắp diễn ra</h3>
+                            <h3>Đã kết thúc</h3>
+                        </div>
+                    </div>
+                    <div class="clear"></div>
+                    <div id="ticket-list-4">
+                        <div class="event-container">
+                            <table class="event-table">
+                                <tbody>
+                                <tr>
+                                    <td><img src="img/weeken-event/wk_4.webp" alt="SK1"/></td>
+                                    <td>ART WORKSHOP " FRENCH LEMON MINI TARTE "</td>
+                                    <td>Workshop</td>
+                                    <td>Garden Art</td>
+                                    <td class="ticket-time">17:30 - 19:30, 11 tháng 12, 2025</td>
+                                    <td>390.000vnđ</td>
+                                    <td><span class="status active">ĐTT</span></td>
+                                    <td>
+                                    <button class="btn detail">Xem chi tiết</button>
+                                    <button class="btn cancel">Hoàn vé</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><img src="img/weeken-event/wk_1.webp" alt="SK1"/></td>
+                                    <td>PHẬT BẢO NGHIÊM TRẤN - TRIỂN LÃM DI SẢN PHẬT GIÁO ĐỘC BẢN GIỮA LÒNG SÀI GÒN</td>
+                                    <td>Triển lãm nghệ thuật</td>
+                                    <td>Tòa nhà Infinity</td>
+                                    <td class="ticket-time">09:00 - 17:30, 31 tháng 08, 2025</td>
+                                    <td>75.000vnđ</td>
+                                    <td><span class="status active">ĐTT</span></td>
+                                    <td>
+                                    <button class="btn detail">Xem chi tiết</button>
+                                    <button class="btn cancel">Hoàn vé</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><img src="img/weeken-event/wk_2.webp" alt="SK1"/></td>
+                                    <td>ART WORKSHOP " UJI MATCHA CHEESECAKE TARTE "</td>
+                                    <td>Workshop</td>
+                                    <td>Garden Art</td>
+                                    <td class="ticket-time">14:00 - 16:00, 02 tháng 11, 2025</td>
+                                    <td>420.000vnđ</td>
+                                    <td><span class="status closed">Hủy</span></td>
+                                    <td>
+                                    <button class="btn detail">Xem chi tiết</button>
+                                    <button class="btn cancel" disabled>Hoàn vé</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><img src="img/weeken-event/wk_3.webp" alt="SK1"/></td>
+                                    <td>Nhà Hát Kịch IDECAF: TẤM CÁM ĐẠI CHIẾN!</td>
+                                    <td>Hát kịch</td>
+                                    <td>Nhà Hát Kịch IDECAF</td>
+                                    <td class="ticket-time">19:30 - 22:30, 07 tháng 12, 2025</td>
+                                    <td>270.000vnđ</td>
+                                    <td><span class="status waiting">Chờ</span></td>
+                                    <td>
+                                    <button class="btn detail">Xem chi tiết</button>
+                                    <button class="btn cancel">Hoàn vé</button>
+                                    </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <a href="index.html">Mua vé ngay</a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="other-introduce">
+                <hr/>
+
+                <span>Có thể bạn cũng thích</span>
+            </div>
+
+            <div id="foryou-event">
+                <div class="event-card">
+                    <img src="img/music-event/ms_1.jpg" alt="Đêm nhạc Thùy Dung">
+                    <div class="event-info">
+                        <h3>[BẾN THÀNH] Đêm nhạc Thùy Dung</h3>
+                        <p class="price">Từ <span>400.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 16 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/music-event/ms_2.jpg" alt="Myra Trần">
+                    <div class="event-info">
+                        <h3>[CAT&MOUSE] MYRA TRẦN - THƯƠNG NGƯỜI THƯƠNG NGƯỜI KHÁC</h3>
+                        <p class="price">Từ <span>500.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 09 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/music-event/ms_3.jpg" alt="Lê Hiếu và Phạm Quỳnh Anh">
+                    <div class="event-info">
+                        <h3>[CAT&MOUSE] CA SĨ LÊ HIẾU VÀ PHẠM QUỲNH ANH - LỜI THÌ THẦM CỦA HỒI ỨC</h3>
+                        <p class="price">Từ <span>500.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 23 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/music-event/ms_4.jpg" alt="Mơ Màng Men Say">
+                    <div class="event-info">
+                        <h3>[DÓC MỘNG MƠ] Mơ Màng Men Say - ST. Sơn Thạch - Phan Mạnh Quỳnh - Bùi Công Nam</h3>
+                        <p class="price">Từ <span>600.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 12 tháng 10, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="weeken-event">
+                <div class="event-card">
+                    <img src="img/weeken-event/wk_1.webp" alt="Triển lãm Phật giáo">
+                    <div class="event-info">
+                        <h3>PHẬT BẢO NGHIÊM TRẤN - TRIỂN LÃM DI SẢN PHẬT GIÁO ĐỘC BẢN GIỮA LÒNG SÀI GÒN</h3>
+                        <p class="price">Từ <span>75.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 06 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/weeken-event/wk_2.webp" alt="Workshop bánh Matcha">
+                    <div class="event-info">
+                        <h3>ART WORKSHOP "UJI MATCHA CHEESECAKE TARTE"</h3>
+                        <p class="price">Từ <span>420.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 07 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/weeken-event/wk_3.webp" alt="Nhà hát IDECAF">
+                    <div class="event-info">
+                        <h3>Nhà Hát Kịch IDECAF: TẤM CÁM ĐẠI CHIẾN!</h3>
+                        <p class="price">Từ <span>270.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 10 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/weeken-event/wk_4.webp" alt="Workshop Lemon Tarte">
+                    <div class="event-info">
+                        <h3>ART WORKSHOP "FRENCH LEMON MINI TARTE"</h3>
+                        <p class="price">Từ <span>390.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 11 tháng 10, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="ad-event">
+                <img src="img/ad_2.webp" alt="AD">
+            </div>
+
+            <div id="stage-event">
+                <div class="event-card">
+                    <img src="img/stage-event/st_1.jpg" alt="Sakura Blossom White Chocolate Mousse Cake">
+                    <div class="event-info">
+                        <h3>ART WORKSHOP "SAKURA BLOSSOM WHITE CHOCOLATE MOUSSE CAKE"</h3>
+                        <p class="price">Từ <span>390.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 08 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/stage-event/st_2.jpg" alt="Đại Náo Xóm Nhà Giàu">
+                    <div class="event-info">
+                        <h3>SKNT TRƯỜNG HÙNG MINH : ĐẠI NÁO XÓM NHÀ GIÀU</h3>
+                        <p class="price">Từ <span>250.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 10 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/stage-event/st_3.jpg" alt="Uji Matcha Cheesecake Tarte">
+                    <div class="event-info">
+                        <h3>ART WORKSHOP "UJI MATCHA CHEESECAKE TARTE"</h3>
+                        <p class="price">Từ <span>420.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 07 tháng 10, 2025</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="img/stage-event/st_4.jpg" alt="Momofuku Style Basil Rasberry Cake">
+                    <div class="event-info">
+                        <h3>ART WORKSHOP "MOMOFUKU STYLE BASIL RASBERRY CAKE"</h3>
+                        <p class="price">Từ <span>420.000đ</span></p>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> 10 tháng 10, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="extend-event">
+                <a href="index.html">Xem thêm sự kiện</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="footer">
+        <div id="top-footer">
+            <div id="introduce-top-footer">
+                <div id="introduce-top-footer-1" class="col-s-12 col-m-6 col-x-4">
+                    Hotline <br/>
+                    <a href="#"><i class="fa-solid fa-phone"></i> Thứ 2 - Chủ nhật (8:00 - 23:00)</a><br/>
+                    <span>1900.1408</span><br/><br/>
+                    Email <br/>
+                    <a href="#"><i class="fa-solid fa-envelope"></i> dohuuquocanh21dk@gmail.com</a><br/><br/>
+                    Văn phòng chính <br/>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i> Trường Đại học Sư phạm Kỹ thuật Hưng Yên, Mỹ Hào, Hưng Yên</a><br/>
+                </div>
+                <div id="introduce-top-footer-2" class="col-s-12 col-m-6 col-x-4">
+                    <span>Dành cho khách hàng</span><br/>
+                    <a href="#">Điều khoản sử dụng cho khách hàng</a><br/><br/>
+                    <span>Dành cho ban tổ chức</span><br/>
+                    <a href="#">Điều khoản sử dụng cho ban tổ chức</a><br/>
+                </div>
+                <div id="introduce-top-footer-3" class="col-s-12 col-m-12 col-x-4">
+                    <span>SƠ ĐỒ ĐƯỜNG ĐI</span>
+                    <iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1006.1468168595192!2d106.06066989822608!3d20.941951695257842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135a30555555555%3A0x39a8acd006ab8e69!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBTxrAgUGjhuqFtIEvhu7kgVGh14bqtdCBIxrBuZyBZw6puLCBDxqEgc-G7nyAy!5e0!3m2!1svi!2s!4v1759670819281!5m2!1svi!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div id="bottom-footer">
+            <div id="bottom-footer-1" class="col-s-12 col-m-6 col-x-4">
+                    <a href="#"><i class="fa-solid fa-calendar-check"></i> TicketQA</a><br/>
+                    <span>Nền tảng quản lý và phân phối vé sự kiện tại Việt Nam © 2025</span>
+            </div>
+            <div id="bottom-footer-2" class="col-s-12 col-m-6 col-x-4">
+                    Công ty TNHH TicketQA <br/>
+                    Đại diện: Đỗ Hữu Quốc Ánh <br/>
+                    Nền tảng bán vé sự kiện nhanh chóng, tiện lợi và an toàn, giúp bạn dễ dàng tìm kiếm và đặt vé cho mọi trải nghiệm yêu thích
+            </div>
+            <div id="bottom-footer-3" class="col-s-12 col-m-12 col-x-4">
+                    <i class="fa-solid fa-circle-check"></i>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

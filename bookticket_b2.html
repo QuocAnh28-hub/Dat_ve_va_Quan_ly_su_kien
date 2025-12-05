@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style/bookticket_b2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>TichketQA Đặt vé sự kiện</title>
+    <script src=".js"></script>
+</head>
+<body>
+    <div id="header">
+        <div id="top-header">
+            <div id="logo-header">
+                <i class="fa-solid fa-calendar-check"></i> <a href="index.html">TichketQA</a>
+            </div>
+        </div>
+    </div>
+    
+    <div id="content">
+        <div id="in-content-1">
+            <div class="overlay"></div>
+            <div id="in-content-1-left">
+                <h3 id="content-title">ART WORKSHOP "FRENCH LEMON MINI TARTE"</h3>
+                <hr/>
+                <span id="content-date"><i class="fa-solid fa-calendar"></i> 17:30 - 19:30, 18/10/2025</span> <br/>
+                <span id="content-address"><i class="fa-solid fa-location-dot"></i> Garden Art</span>
+            </div>
+            <div id="in-content-1-right">
+                <p>Hoàn tất đặt vé trong</p>
+                <div id="time">
+                    <div id="minutes" class="time-item">15</div>
+                    <span>:</span>
+                    <div id="seconds" class="time-item">00</div>
+                </div>
+            </div>
+        </div>
+        <div id="in-content-2">
+            <div id="in-content-2-left">
+                <h2>BẢNG CÂU HỎI</h2>
+                <div id="form-question">
+                    <h3>Có trẻ em (dưới 15 tuổi) đi cùng hay không? <span class="required">*</span></h3>
+                    <p>Trẻ em dưới 15 tuổi tham gia cần có phụ huynh đi kèm</p>
+                    <div class="radio-group">
+                    <label><input type="radio" name="treem"> Có</label>
+                    <label><input type="radio" name="treem"> Không</label>
+                    </div>
+
+                    <h3>Tôi đồng ý cho TicketQA & BTC sử dụng thông tin đặt vé nhằm mục đích vận hành sự kiện <span class="required">*</span></h3>
+                    <div class="radio-group">
+                    <label><input type="radio" name="dongy"> Tôi đồng ý</label>
+                    </div>
+
+                    <h3>Số điện thoại liên hệ <span class="required">*</span></h3>
+                    <input type="text" placeholder="Điền câu trả lời của bạn">
+                </div>
+            </div>
+            <div id="in-content-2-right">
+                <div class="summary-header">
+                    <h4>Thông tin đặt vé</h4>
+                    <a href="#">Chọn lại vé</a>
+                    </div>
+                    <div class="summary-content">
+                    <div class="row">
+                        <span>Loại vé</span>
+                        <span>Số lượng</span>
+                    </div>
+                    <div class="row">
+                        <span>Tiêu Chuẩn</span>
+                        <span>01</span>
+                    </div>
+                    <div class="row price">
+                        <span>390.000 đ</span>
+                        <span>390.000 đ</span>
+                    </div>
+                    <hr>
+                    <div class="row total">
+                        <span>Tạm tính 1 vé</span>
+                        <span class="highlight">390.000 đ</span>
+                    </div>
+                    <p class="note">Vui lòng trả lời tất cả câu hỏi để tiếp tục</p>
+                    <a href="payment.html" class="continue-btn">Tiếp tục <i class="fa-solid fa-angle-right"></i></a>
+                    <a href="bookticket_b1.html" class="back-btn">Quay lại</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style/admin-user-management.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>TichketQA Đặt vé sự kiện</title>
+    <script src="JavaScript/admin-user-management.js"></script>
+</head>
+<body>
+    <div id="header">
+        <div id="top-header">
+            <div id="logo-header">
+                <i class="fa-solid fa-calendar-check"></i> <a href="index.html">TichketQA</a>
+            </div>
+            <div id="function-header">
+                <div id="login-header">
+                    <a href="login.html">Đăng xuất </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="content">
+        <div id="in-content">
+            <div id="in-content-1">
+
+                <div id="info-user">
+                    <h2>System Administrator</h2>
+                    <img src="img/avt.jpg" alt="Avt">
+                    <span>Tài khoản của</span> <br/>
+                    <h4><i class="fa-solid fa-user-tie"></i> Admin system</h4>
+                </div>
+                
+                <div id="menu-event">
+                    <ul>
+                        <li id="user-management"><i class="fa-solid fa-users"></i> Quản lý tài khoản</li>
+                        <li id="event-censorship"><a href="admin-event-censorship.html"><i class="fa-solid fa-calendar-check"></i> Kiểm duyệt sự kiện</a></li>
+                        <li id="customer-support"><a href="admin-customer-support.html"><i class="fa-solid fa-headset"></i> Hỗ trợ khách hàng</a></li>
+                        <li id="commission-revenue"><a href="admin-commission-revenue.html"><i class="fa-solid fa-handshake"></i> Doanh thu hoa hồng</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div id="in-content-2">
+                <div id="event-list">
+                    <div id="event-list-1">
+                        <h2>Tài khoản hệ thống</h2>
+                        <hr/>
+                    </div>
+
+                    <div id="find-user">
+                        <div id="in-find-user">
+                            <div id="logo-find-user"><i class="fa-solid fa-magnifying-glass"></i></div>
+                            <input type="search" placeholder="Tìm kiếm tài khoản"/>
+                            <button><b>Tìm kiếm</b></button>
+                        </div>
+                    </div>
+
+                    <div id="event-list-4">
+                        <div id="in-event-list-4">
+                            <div class="event-container">
+                                <table class="event-table">
+                                    <thead>
+                                    <tr>
+                                        <th>Mã người dùng</th>
+                                        <th>Họ tên</th>
+                                        <th>SĐT</th>
+                                        <th>Email</th>
+                                        <th>Trạng thái</th>
+                                        <th></th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                    <tr>
+                                        <td>TK001</td>
+                                        <td>Đỗ Hữu Quốc Ánh</td>
+                                        <td>0395134241</td>
+                                        <td>dohuuquocanh21dk@gmail.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK002</td>
+                                        <td>Nguyễn Hoàng Lê</td>
+                                        <td>0978234591</td>
+                                        <td>hoangle@example.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK003</td>
+                                        <td>Trần Tiến Đạt</td>
+                                        <td>0912456789</td>
+                                        <td>tiendat123@gmail.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK004</td>
+                                        <td>Phạm Nhật Huy</td>
+                                        <td>0389123456</td>
+                                        <td>nhathuy@gmail.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK005</td>
+                                        <td>Võ Minh Tuấn</td>
+                                        <td>0965123987</td>
+                                        <td>minhtuan.vo@example.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK006</td>
+                                        <td>Lê Thị Thanh</td>
+                                        <td>0932456712</td>
+                                        <td>thanhle@gmail.com</td>
+                                        <td><span class="status closed">Khóa</span></td>
+                                        <td>
+                                            <button class="btn detail">Mở</button>
+                                            <button class="btn cancel" disabled>Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK007</td>
+                                        <td>Ngô Quang Huy</td>
+                                        <td>0987654321</td>
+                                        <td>ngohuy@example.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK008</td>
+                                        <td>Trịnh Kim Anh</td>
+                                        <td>0903456789</td>
+                                        <td>kimanh.trinh@example.com</td>
+                                        <td><span class="status closed">Khóa</span></td>
+                                        <td>
+                                            <button class="btn detail">Mở</button>
+                                            <button class="btn cancel" disabled>Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK009</td>
+                                        <td>Đặng Gia Bảo</td>
+                                        <td>0379123987</td>
+                                        <td>giabao@example.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK010</td>
+                                        <td>Phan Quốc Trung</td>
+                                        <td>0917234598</td>
+                                        <td>quoctrung@example.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK011</td>
+                                        <td>Huỳnh Ngọc Lan</td>
+                                        <td>0988887777</td>
+                                        <td>lanhuynh@example.com</td>
+                                        <td><span class="status active">Mở</span></td>
+                                        <td>
+                                            <button class="btn detail" disabled>Mở</button>
+                                            <button class="btn cancel">Khóa</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>TK012</td>
+                                        <td>Trương Văn Bình</td>
+                                        <td>0905123456</td>
+                                        <td>binhtruong@example.com</td>
+                                        <td><span class="status closed">Khóa</span></td>
+                                        <td>
+                                            <button class="btn detail">Mở</button>
+                                            <button class="btn cancel" disabled>Khóa</button>
+                                        </td>
+                                    </tr>
+                                    
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="footer">
+        <div id="top-footer">
+            <div id="introduce-top-footer">
+                <div id="introduce-top-footer-1" class="col-s-12 col-m-6 col-x-4">
+                    Hotline <br/>
+                    <a href="#"><i class="fa-solid fa-phone"></i> Thứ 2 - Chủ nhật (8:00 - 23:00)</a><br/>
+                    <span>1900.1408</span><br/><br/>
+                    Email <br/>
+                    <a href="#"><i class="fa-solid fa-envelope"></i> dohuuquocanh21dk@gmail.com</a><br/><br/>
+                    Văn phòng chính <br/>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i> Trường Đại học Sư phạm Kỹ thuật Hưng Yên, Mỹ Hào, Hưng Yên</a><br/>
+                </div>
+                <div id="introduce-top-footer-2" class="col-s-12 col-m-6 col-x-4">
+                    <span>Dành cho khách hàng</span><br/>
+                    <a href="#">Điều khoản sử dụng cho khách hàng</a><br/><br/>
+                    <span>Dành cho ban tổ chức</span><br/>
+                    <a href="#">Điều khoản sử dụng cho ban tổ chức</a><br/>
+                </div>
+                <div id="introduce-top-footer-3" class="col-s-12 col-m-12 col-x-4">
+                    <span>SƠ ĐỒ ĐƯỜNG ĐI</span>
+                    <iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1006.1468168595192!2d106.06066989822608!3d20.941951695257842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135a30555555555%3A0x39a8acd006ab8e69!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBTxrAgUGjhuqFtIEvhu7kgVGh14bqtdCBIxrBuZyBZw6puLCBDxqEgc-G7nyAy!5e0!3m2!1svi!2s!4v1759670819281!5m2!1svi!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        <div id="bottom-footer">
+            <div id="bottom-footer-1" class="col-s-12 col-m-6 col-x-4">
+                    <a href="#"><i class="fa-solid fa-calendar-check"></i> TicketQA</a><br/>
+                    <span>Nền tảng quản lý và phân phối vé sự kiện tại Việt Nam © 2025</span>
+            </div>
+            <div id="bottom-footer-2" class="col-s-12 col-m-6 col-x-4">
+                    Công ty TNHH TicketQA <br/>
+                    Đại diện: Đỗ Hữu Quốc Ánh <br/>
+                    Nền tảng bán vé sự kiện nhanh chóng, tiện lợi và an toàn, giúp bạn dễ dàng tìm kiếm và đặt vé cho mọi trải nghiệm yêu thích
+            </div>
+            <div id="bottom-footer-3" class="col-s-12 col-m-12 col-x-4">
+                    <i class="fa-solid fa-circle-check"></i>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

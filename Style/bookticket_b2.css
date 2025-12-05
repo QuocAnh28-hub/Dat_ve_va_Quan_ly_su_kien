@@ -1,0 +1,351 @@
+*{
+	box-sizing: border-box;
+}
+
+body{
+	margin: 0px;
+	font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(250, 250, 250);
+}
+
+.clear{
+	clear: both;
+}
+
+.col-1{width: 8.33%;}
+.col-2{width: 16.66%;}
+.col-3{width: 25.0%;}
+.col-4{width: 33.33%;}
+.col-5{width: 41.66%;}
+.col-6{width: 50.0%;}
+.col-7{width: 58.33%;}
+.col-8{width: 66.66%;}
+.col-9{width: 75.0%;}
+.col-10{width: 83.33%;}
+.col-11{width: 91.66%;}
+.col-12{width: 100%;}
+
+[class*="col-"]{
+	width: 100%;
+	float: left;
+}
+
+/*--------------------------------HEADER-------------------------------------------*/
+#header{
+    height: 76px;
+    width: 100%;
+    position: fixed;
+    z-index: 9999;
+}
+
+#top-header{
+    height: 76px;
+    background-color: rgb(27, 217, 125);
+    width: 100%;
+}
+
+#logo-header{
+    float: left;
+    width: 25%;
+    height: 100%;
+    text-align: right;
+    padding-right: 60px;
+    font-size: 25pt;
+    color: white;
+    padding-top: 18px;
+}
+
+#logo-header a{
+    text-decoration: none;
+    color: white;
+}
+
+/*--------------------------------CONTENT-------------------------------------------*/
+#content{
+    width: 100%;
+    height: 835px;
+    padding-top: 76px;
+}
+
+/*------------------content-1---------------*/
+#in-content-1 {
+    position: relative;
+    width: 100%;
+    height: 30%;
+    background-image: url("../img/weeken-event/wk_4.webp");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: left;
+    color: white;
+    overflow: hidden;
+    padding: 20px 150px;
+}
+
+#in-content-1 .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.482);
+    backdrop-filter: blur(16px);     
+    z-index: 1;
+}
+
+#in-content-1-left{
+    z-index: 2;
+    width: 75%;
+    float: left;
+    font-weight: bolder;
+    margin-right: 30px;
+}
+
+#in-content-1-left hr{
+    width: 100%;
+    height: 1px;
+    border: none;
+    background-color: #ffffff;
+    margin-bottom: 20px;
+}
+
+#in-content-1-left span{
+    line-height: 30px;
+}
+
+#in-content-1-right{
+    z-index: 2;
+    width: 20%;
+    float: left;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding-top: 30px;
+    color: white;
+    backdrop-filter: blur(8px);
+}
+
+#in-content-1-right p{
+    font-size: 14pt;
+}
+
+#time {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.time-item {
+    background-color: #ff4555;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 16pt;
+    font-weight: bolder;
+}
+
+#time span {
+    font-size: 22px;
+    font-weight: bolder;
+}
+
+/*------------------content-2---------------*/
+#in-content-2{
+    float: left;
+    height: 70%;
+    width: 100%;
+    background-color: #252528;
+    padding: 20px 150px;
+}
+
+#in-content-2-left{
+    width: 66%;
+    float: left;
+}
+
+#in-content-2-left h2{
+    color: rgb(27, 217, 125);
+}
+
+#form-question{
+    padding: 25px;
+    border-radius: 10px;
+    background-color: #41414b;
+}
+
+#form-question h3{
+    font-size: 12pt;
+    margin-top: 40px;
+    color: white;
+}
+
+#form-question p{
+    font-size: 13px;
+    color: #bbb;
+    margin: 5px 0 10px;
+}
+
+#form-question label{
+    color: #ffffff;
+}
+
+.required {
+    color: #ff4b4b;
+}
+
+input[type="radio"] {
+    margin-right: 8px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: #1e1e1e;
+    color: white;
+    font-size: 12pt;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+    margin: 10px 0;
+}
+
+#in-content-2-right{
+    width: 30%;
+    float: left;
+    background-color: white;
+    padding: 10px 20px;
+    margin: 68px 20px;
+    border-radius: 10px;
+    padding-bottom: 30px;
+}
+
+.summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.summary-header a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 12pt;
+}
+
+.summary-content .row {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+    font-size: 12pt;
+}
+
+.price {
+    color: #444;
+}
+
+.total {
+    font-weight: bolder;
+    font-size: 12pt;
+}
+
+.highlight {
+    color: #00c26f;
+}
+
+.note {
+    font-size: 10pt;
+    color: #bbb;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.continue-btn {
+    width: 100%;
+    background-color: #00c26f;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 12pt;
+    font-weight: bolder;
+    padding: 10px 130px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.continue-btn:hover {
+    background-color: #00a35d;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 10px;
+    width: 100%;
+    background-color: #555555;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 12pt;
+    font-weight: bolder;
+    padding: 10px 130px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Cho mobile */
+@media only screen and (max-width: 768px){
+	
+}
+
+/*---------------------------------------------------------------------------*/
+/* Cho tablet */
+@media only screen and (min-width: 768px){
+    .col-s-1{width: 8.33%;}
+	.col-s-2{width: 16.66%;}
+	.col-s-3{width: 25.0%;}
+	.col-s-4{width: 33.33%;}
+	.col-s-5{width: 41.66%;}
+	.col-s-6{width: 50.0%;}
+	.col-s-7{width: 58.33%;}
+	.col-s-8{width: 66.66%;}
+	.col-s-9{width: 75.0%;}
+	.col-s-10{width: 83.33%;}
+	.col-s-11{width: 91.66%;}
+	.col-s-12{width: 100%;}
+    
+}
+
+/* Cho pc, laptop */
+@media only screen and (min-width: 1020px){
+	.col-m-1{width: 8.33%;}
+	.col-m-2{width: 16.66%;}
+	.col-m-3{width: 25.0%;}
+	.col-m-4{width: 33.33%;}
+	.col-m-5{width: 41.66%;}
+	.col-m-6{width: 50.0%;}
+	.col-m-7{width: 58.33%;}
+	.col-m-8{width: 66.66%;}
+	.col-m-9{width: 75.0%;}
+	.col-m-10{width: 83.33%;}
+	.col-m-11{width: 91.66%;}
+	.col-m-12{width: 100%;}
+
+}
+
+/* Cho TV */
+@media only screen and (min-width: 1280px){
+	.col-x-1{width: 8.33%;}
+	.col-x-2{width: 16.66%;}
+	.col-x-3{width: 25.0%;}
+	.col-x-4{width: 33.33%;}
+	.col-x-5{width: 41.66%;}
+	.col-x-6{width: 50.0%;}
+	.col-x-7{width: 58.33%;}
+	.col-x-8{width: 66.66%;}
+	.col-x-9{width: 75.0%;}
+	.col-x-10{width: 83.33%;}
+	.col-x-11{width: 91.66%;}
+	.col-x-12{width: 100%;}
+
+}
