@@ -9,6 +9,48 @@ document.addEventListener("DOMContentLoaded", function() {
     const headerFindRight = document.getElementById("header-find-right");
     const headerUserRight = document.getElementById("header-user-right");
 
+    const chatbotBtn = document.querySelector("#chatbot a");
+    const chatPopup = document.getElementById("chat-popup");
+    const chatClose = document.getElementById("chat-close");
+    const chatSend = document.getElementById("chat-send");
+    const chatInput = document.getElementById("chat-input");
+    const chatBody = document.querySelector(".chat-body");
+
+    chatbotBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        chatPopup.style.display = "flex";
+    });
+
+    chatClose.addEventListener("click", () => {
+        chatPopup.style.display = "none";
+    });
+
+    chatSend.addEventListener("click", sendMessage);
+    chatInput.addEventListener("keypress", (e) => {
+        if (e.key === "Enter") sendMessage();
+    });
+
+    function sendMessage() {
+        const text = chatInput.value.trim();
+        if (!text) return;
+
+        const msg = document.createElement("div");
+        msg.className = "chat-message user";
+        msg.innerHTML = `<div class="bubble">${text}</div>`;
+        chatBody.appendChild(msg);
+
+        chatInput.value = "";
+        chatBody.scrollTop = chatBody.scrollHeight;
+
+        setTimeout(() => {
+            const reply = document.createElement("div");
+            reply.className = "chat-message admin";
+            reply.innerHTML = `<div class="bubble">Admin đã nhận được tin nhắn của bạn 👍</div>`;
+            chatBody.appendChild(reply);
+            chatBody.scrollTop = chatBody.scrollHeight;
+        }, 800);
+    }
+
     btnFind?.addEventListener("click", () => {
         headerFindRight.classList.toggle("active");
 

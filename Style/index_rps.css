@@ -775,7 +775,140 @@ body{
     padding: 50px;
 }
 
+#chatbot {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    animation: pulse 2s infinite ease-in-out;
+    text-align: center;
+    background: linear-gradient(to right, #458a3a, #199117);
+    box-shadow: 0 0 10px rgba(229, 233, 229, 0.981);
+    cursor: pointer;
+}
 
+#chatbot svg {
+    width: 20px;
+    height: 40px;
+    color: white;
+}
+
+#chatbot2 {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    animation: pulse 2s infinite ease-in-out;
+    text-align: center;
+    background: linear-gradient(to right, #458a3a, #199117);
+    box-shadow: 0 0 10px rgba(229, 233, 229, 0.981);
+    cursor: pointer;
+}
+
+#chatbot2 svg {
+    width: 20px;
+    height: 40px;
+    color: white;
+}
+
+/*---------------------------------chatbot------------------------------------*/
+#chat-popup {
+    position: fixed;
+    bottom: 90px;
+    right: 25px;
+    width: 320px;
+    height: 420px;
+    background: #1e1e1e;
+    border-radius: 14px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    z-index: 9999;
+}
+
+.chat-header {
+    background: #00ff8c;
+    color: #000;
+    padding: 12px 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 14px 14px 0 0;
+}
+
+.chat-header i {
+    cursor: pointer;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+}
+
+.chat-message {
+    margin-bottom: 10px;
+    display: flex;
+}
+
+.chat-message.admin {
+    justify-content: flex-start;
+}
+
+.chat-message.user {
+    justify-content: flex-end;
+}
+
+.bubble {
+    max-width: 75%;
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.admin .bubble {
+    background: #333;
+    color: #fff;
+    border-top-left-radius: 0;
+}
+
+.user .bubble {
+    background: #00ff8c;
+    color: #000;
+    border-top-right-radius: 0;
+}
+
+.chat-footer {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #333;
+}
+
+.chat-footer input {
+    flex: 1;
+    background: #2a2a2a;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 12px;
+    color: #fff;
+    outline: none;
+}
+
+.chat-footer button {
+    background: #00ff8c;
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    margin-left: 8px;
+    cursor: pointer;
+}
+/*----------------------------------------------------------------------------*/
 
 /* Cho mobile */
 @media only screen and (max-width: 768px){
