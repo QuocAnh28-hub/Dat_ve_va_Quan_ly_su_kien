@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", function() {
         setTimeout(() => {
             const reply = document.createElement("div");
             reply.className = "chat-message admin";
-            reply.innerHTML = `<div class="bubble">Admin đã nhận được tin nhắn của bạn 👍</div>`;
+            reply.innerHTML = `<div class="bubble">Admin đã nhận được tin nhắn của bạn</div>`;
             chatBody.appendChild(reply);
             chatBody.scrollTop = chatBody.scrollHeight;
         }, 800);
@@ -100,7 +100,17 @@ document.addEventListener("DOMContentLoaded", function() {
         dot.classList.toggle("active", i === index);
         });
     }
-    
+
+    function startSlideShow() {
+        slideInterval = setInterval(() => {
+            currentSlide++;
+            if (currentSlide >= leftImages.length) {
+                currentSlide = 0;
+            }
+            showSlide(currentSlide);
+        }, 1500);
+    }
+
     dots.forEach((dot, index) => {
         dot.addEventListener("click", (e) => {
         e.preventDefault();
